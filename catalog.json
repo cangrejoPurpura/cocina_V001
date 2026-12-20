@@ -1,0 +1,12 @@
+{
+  "materials": [
+    { "id": "roble_kendal", "name": "Roble Kendal", "color": "#9b7e5e", "roughness": 0.55, "metalness": 0.0 },
+    { "id": "blanco_alpino", "name": "Blanco Alpino", "color": "#f2f1ed", "roughness": 0.35, "metalness": 0.0 },
+    { "id": "gris_arcilla", "name": "Gris Arcilla", "color": "#7b7a76", "roughness": 0.5, "metalness": 0.0 },
+    { "id": "negro_mate", "name": "Negro Mate", "color": "#232528", "roughness": 0.65, "metalness": 0.0 },
+    { "id": "granito_negro", "name": "Granito Negro", "color": "#1c1e21", "roughness": 0.15, "metalness": 0.05 },
+    { "id": "cuarzo_blanco", "name": "Cuarzo Blanco", "color": "#eae8e3", "roughness": 0.18, "metalness": 0.0 },
+    { "id": "acero", "name": "Acero Inoxidable", "color": "#c8cdd2", "roughness": 0.28, "metalness": 0.9 },
+    { "id": "roble_escandinavo", "name": "Roble Escandinavo", "color": "#c5ab88", "roughness": 0.58, "metalness": 0.0 }
+  ]
+}
