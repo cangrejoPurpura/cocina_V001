@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Cocina 3D — Visor & Configurador</title>
-    <script type="module" crossorigin src="./assets/index-C-k0lXfg.js"></script>
+    <script type="module" crossorigin src="./assets/index-C590Kbro.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-DjfdAzdX.css">
   </head>
   <body>
@@ -13,7 +13,7 @@
     <aside id="hud">
       <div class="hud-header">
         <h1>Cocina 3D</h1>
-        <span id="status-badge">Demo</span>
+        <span id="status-badge">60 FPS</span>
       </div>
 
       <section class="hud-section">
@@ -66,6 +66,14 @@
       </section>
 
       <section class="hud-section">
+        <h2>Rendimiento / Calidad</h2>
+        <div class="btn-row">
+          <button id="btn-perf-fast">Fluido (60 FPS)</button>
+          <button id="btn-perf-bal" class="active">Equilibrado</button>
+        </div>
+      </section>
+
+      <section class="hud-section">
         <h2>Calidad AO (Ruido de sombras)</h2>
         <label class="control">
           <span>Intensidad AO: <strong id="ao-scale-val">0.85</strong></span>
@@ -76,12 +84,12 @@
           <input id="ao-radius" type="range" min="0.10" max="0.80" step="0.02" value="0.28" />
         </label>
         <label class="control">
-          <span>Suavizado (Denoise): <strong id="ao-denoise-val">12</strong></span>
-          <input id="ao-denoise" type="range" min="2" max="20" step="1" value="12" />
+          <span>Suavizado (Denoise): <strong id="ao-denoise-val">10</strong></span>
+          <input id="ao-denoise" type="range" min="2" max="20" step="1" value="10" />
         </label>
         <label class="control">
-          <span>Muestras AO: <strong id="ao-samples-val">32</strong></span>
-          <input id="ao-samples" type="range" min="8" max="48" step="8" value="32" />
+          <span>Muestras AO: <strong id="ao-samples-val">12</strong></span>
+          <input id="ao-samples" type="range" min="4" max="32" step="4" value="12" />
         </label>
       </section>
 
