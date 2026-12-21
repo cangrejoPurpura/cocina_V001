@@ -4,16 +4,21 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Cocina 3D — Visor & Configurador</title>
-    <script type="module" crossorigin src="./assets/index-BpZEBBM9.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DjfdAzdX.css">
+    <script type="module" crossorigin src="./assets/index-BORU7jsc.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-bBU3KzgW.css">
   </head>
   <body>
     <canvas id="webgl"></canvas>
 
+    <button id="btn-toggle-hud" title="Mostrar / Ocultar panel (P)">⚙ Controles</button>
+
     <aside id="hud">
       <div class="hud-header">
         <h1>Cocina 3D</h1>
-        <span id="status-badge">60 FPS</span>
+        <div class="hud-header-right">
+          <span id="status-badge">60 FPS</span>
+          <button id="btn-close-hud" title="Ocultar panel (P)">✕</button>
+        </div>
       </div>
 
       <section class="hud-section">
