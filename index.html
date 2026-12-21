@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Cocina 3D — Visor & Configurador</title>
-    <script type="module" crossorigin src="./assets/index-BkqoJuin.js"></script>
+    <script type="module" crossorigin src="./assets/index-BpZEBBM9.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-DjfdAzdX.css">
   </head>
   <body>
@@ -33,18 +33,26 @@
       </section>
 
       <section class="hud-section">
-        <h2>Iluminación</h2>
+        <h2>Lámparas de techo (cónicas)</h2>
+        <div class="btn-row">
+          <button id="btn-ceiling-toggle" class="active">Techo: ON</button>
+          <button id="btn-save-settings">Guardar ajustes</button>
+        </div>
         <label class="control">
           <span>Temperatura: <strong id="temp-val">4500K</strong></span>
           <input id="light-temp" type="range" min="2700" max="6500" step="100" value="4500" />
         </label>
         <label class="control">
-          <span>Intensidad: <strong id="int-val">1.2</strong></span>
-          <input id="light-intensity" type="range" min="0.2" max="4.0" step="0.1" value="1.2" />
+          <span>Potencia techo: <strong id="int-val">24.0</strong></span>
+          <input id="light-intensity" type="range" min="0" max="60" step="1" value="24" />
         </label>
         <label class="control">
-          <span>Exposición: <strong id="exp-val">0.88</strong></span>
-          <input id="exposure" type="range" min="0.4" max="1.6" step="0.04" value="0.88" />
+          <span>Ángulo cono: <strong id="cone-val">56°</strong></span>
+          <input id="light-cone" type="range" min="25" max="80" step="1" value="56" />
+        </label>
+        <label class="control">
+          <span>Exposición: <strong id="exp-val">0.95</strong></span>
+          <input id="exposure" type="range" min="0.4" max="1.6" step="0.04" value="0.95" />
         </label>
         <label class="control">
           <span>Entorno HDRI</span>
@@ -56,13 +64,14 @@
           </select>
         </label>
         <label class="control">
-          <span>Ambiente HDRI: <strong id="hdri-val">0.42</strong></span>
-          <input id="hdri-intensity" type="range" min="0.0" max="1.5" step="0.05" value="0.42" />
+          <span>Ambiente HDRI: <strong id="hdri-val">0.45</strong></span>
+          <input id="hdri-intensity" type="range" min="0.0" max="1.5" step="0.05" value="0.45" />
         </label>
         <div class="btn-row">
           <button id="btn-ao" class="active">AO Sombras: ON</button>
           <button id="btn-bloom" class="active">Bloom LED: ON</button>
         </div>
+        <p class="hint" id="save-hint">Tus cambios se guardan automáticamente en el navegador. Pulsa "Guardar ajustes" para grabarlos en el proyecto y pasarlos a Blender.</p>
       </section>
 
       <section class="hud-section">
@@ -104,8 +113,40 @@
           <input id="led-temp" type="range" min="2700" max="6500" step="100" value="4500" />
         </label>
         <label class="control">
-          <span>Intensidad LED: <strong id="led-int-val">3.0</strong></span>
-          <input id="led-intensity" type="range" min="0" max="12" step="0.5" value="3.0" />
+          <span>Intensidad LED: <strong id="led-int-val">3.5</strong></span>
+          <input id="led-intensity" type="range" min="0" max="12" step="0.5" value="3.5" />
+        </label>
+      </section>
+
+      <section class="hud-section">
+        <h2>Melaminas (PBR 5 mapas)</h2>
+        <label class="control">
+          <span>Melamina</span>
+          <select id="mel-select">
+            <option value="H3171_ST12_Roble_Kendal_encerado">Roble Kendal encerado</option>
+            <option value="U727_ST9_Gris_arcilla">Gris Arcilla</option>
+            <option value="W1100_PG_Blanco_alpino">Blanco Alpino</option>
+          </select>
+        </label>
+        <label class="control">
+          <span>1. Albedo (Brillo): <strong id="mel-albedo-val">1.00</strong></span>
+          <input id="mel-albedo" type="range" min="0.40" max="1.40" step="0.02" value="1.00" />
+        </label>
+        <label class="control">
+          <span>2. Roughness (Rugosidad): <strong id="mel-rough-val">0.52</strong></span>
+          <input id="mel-rough" type="range" min="0.05" max="1.00" step="0.02" value="0.52" />
+        </label>
+        <label class="control">
+          <span>3. Normal (Relieve): <strong id="mel-norm-val">0.20</strong></span>
+          <input id="mel-norm" type="range" min="0.00" max="2.00" step="0.05" value="0.20" />
+        </label>
+        <label class="control">
+          <span>4. Metalness: <strong id="mel-metal-val">0.00</strong></span>
+          <input id="mel-metal" type="range" min="0.00" max="1.00" step="0.02" value="0.00" />
+        </label>
+        <label class="control">
+          <span>5. AO (Oclusión): <strong id="mel-ao-val">1.00</strong></span>
+          <input id="mel-ao" type="range" min="0.00" max="2.00" step="0.05" value="1.00" />
         </label>
       </section>
     </aside>

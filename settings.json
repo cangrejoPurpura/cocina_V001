@@ -1,0 +1,41 @@
+{
+  "lightTemp": 4500,
+  "ceilingEnabled": true,
+  "ceilingIntensity": 24.0,
+  "ceilingAngle": 56,
+  "exposure": 0.95,
+  "hdri": "./env/estudio_neutro.hdr",
+  "hdriIntensity": 0.45,
+  "aoEnabled": true,
+  "bloomEnabled": true,
+  "aoScale": 0.85,
+  "aoRadius": 0.28,
+  "aoDenoise": 10,
+  "aoSamples": 12,
+  "ledEnabled": true,
+  "ledTemp": 4500,
+  "ledIntensity": 3.5,
+  "melamines": {
+    "H3171_ST12_Roble_Kendal_encerado": {
+      "albedo": 1.0,
+      "roughness": 0.52,
+      "normal": 0.20,
+      "metalness": 0.0,
+      "ao": 1.0
+    },
+    "U727_ST9_Gris_arcilla": {
+      "albedo": 1.0,
+      "roughness": 0.34,
+      "normal": 0.10,
+      "metalness": 0.0,
+      "ao": 1.0
+    },
+    "W1100_PG_Blanco_alpino": {
+      "albedo": 1.0,
+      "roughness": 0.34,
+      "normal": 0.10,
+      "metalness": 0.0,
+      "ao": 1.0
+    }
+  }
+}
